@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Приглашение на день рождения!</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #ffebee;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            padding: 30px;
+        }
+        h1 {
+            color: #e91e63;
+        }
+        p {
+            line-height: 1.6;
+            color: #555;
+        }
+        .photo-container {
+            margin: 20px 0;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #e91e63;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+        }
+        .btn:hover {
+            background-color: #c2185b;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        .btn:active {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Приглашение на день рождения!</h1>
+        
+        <p>My dear people!</p>
+        <p>Приглашаю тебя отпраздновать мой день рождения!</p>
+        <p><strong>Когда:</strong> 12 мая 2026 года, 06:00</p>
+        <p><strong>Где:</strong> деревня Дубровное, дом 15</p>
+        <p>Будет мега весело,приготовлю самый вкусный шашлык и будет очень празднично! Жду тебя!</p>
+
+
+        <div class="photo-container">
+            <img src="https://avatars.mds.yandex.net/i?id=5a3826ba837d9bdcf6b436c33ea195077cdbdb6f-9716553-images-thumbs&ref=rim&n=33&w=300&h=200" alt="Праздничное фото">
+        </div>
+    
+
+        <button class="btn" onclick="confirmAttendance()">Приду на день рождения</button>
+    </div>
+
+    <script>
+        function confirmAttendance() {
+            alert('Отлично! Очень рад, что ты придёшь! Жду с нетерпением!');
+        }
+    </script>
+</body>
+</html>
